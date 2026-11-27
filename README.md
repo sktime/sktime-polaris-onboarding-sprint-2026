@@ -124,7 +124,7 @@ poetry run jupyter lab
 
 Poetry does not read the CPU-only PyTorch setting in `pyproject.toml`, so on Linux and Windows it installs the large CUDA build. To avoid that, run `poetry run pip install torch --index-url https://download.pytorch.org/whl/cpu` before `poetry install`, or use one of the other options.
 
-Jupyter Lab opens in your browser. Open `notebooks/00_sktime_general_intro.ipynb`, and select the kernel for the environment where you installed the dependencies. If that environment is not listed as a kernel, register it yourself:
+Jupyter Lab opens in your browser. Open `notebooks/sktime_general_intro.ipynb`, and select the kernel for the environment where you installed the dependencies. If that environment is not listed as a kernel, register it yourself:
 
 ```bash
 python -m ipykernel install --user --name sktime-sprint --display-name "sktime sprint"
