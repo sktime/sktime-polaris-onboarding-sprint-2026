@@ -336,6 +336,7 @@ Community links for sktime are on the [get involved page](https://www.sktime.net
 
 Similar workshop and tutorial repositories, most recent first:
 
+- [WeAreDevelopers Conference India 2026 - sktime workshop](https://github.com/sktime/wad-india-2026)
 - [PyCon Ireland 2026 - sktime workshop](https://github.com/sktime/sktime-workshop-pycon-ireland-2026)
 - [WeAreDevelopers World Congress Europe 2026 - sktime workshop](https://github.com/sktime/sktime-workshop-wearedevelopers-europe-2026)
 - [Python Brasil 2025 - sktime workshop materials](https://github.com/sktime/python_brasil_2025)
