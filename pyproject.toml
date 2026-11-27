@@ -1,0 +1,37 @@
+[project]
+name = "sktime-polaris-onboarding-sprint-2026"
+version = "0.1.0"
+description = "Setup guide and notebooks for the sktime onboarding sprint 2026 at Polaris School of Technology"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    # sktime
+    "sktime>=1.3.0",
+    "scikit-learn",
+    "statsmodels",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    # pytorch-forecasting
+    "torch",
+    "pytorch-forecasting>=1.8.0",
+    # notebooks
+    "jupyter",
+    "ipykernel",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.uv]
+package = false
+
+# CPU-only PyTorch on Linux and Windows: the default wheels there bundle CUDA
+# and are several GB. macOS wheels from PyPI are small and support Apple Silicon.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }]
